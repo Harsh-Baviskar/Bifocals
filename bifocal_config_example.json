@@ -1,0 +1,28 @@
+{
+  "flat_top": {
+    "left": {
+      "segment_height_mm": 8.0,
+      "segment_width_mm": 28.0,
+      "y_offset_mm": 14.0,
+      "x_offset_mm": 0.0
+    },
+    "right": {
+      "segment_height_mm": 8.0,
+      "segment_width_mm": 28.0,
+      "y_offset_mm": 14.0,
+      "x_offset_mm": 0.0
+    }
+  },
+  "round_segment": {
+    "left": {
+      "segment_radius_mm": 11.0,
+      "y_offset_mm": 14.0,
+      "x_offset_mm": 0.0
+    },
+    "right": {
+      "segment_radius_mm": 11.0,
+      "y_offset_mm": 14.0,
+      "x_offset_mm": 0.0
+    }
+  }
+}
